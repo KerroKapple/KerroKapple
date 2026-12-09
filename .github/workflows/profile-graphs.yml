@@ -58,7 +58,7 @@ jobs:
       - name: Render readme stats cards
         working-directory: readme-stats
         env:
-          PAT_1: ${{ secrets.GITHUB_TOKEN }}
+          PAT_1: ${{ secrets.README_STATS_TOKEN }}  # 无权限经典 PAT；GITHUB_TOKEN 读不到 stargazers 等字段
           PORT: 5200
         run: |
           npm install --no-audit --no-fund
