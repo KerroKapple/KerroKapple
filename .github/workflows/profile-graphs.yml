@@ -48,6 +48,35 @@ jobs:
           curl -sf -o ../dist/activity-graph-dark.svg "$base&theme=react-dark&bg_color=0d1117&color=c9a378&line=c9a378&point=c9a378"
           ! grep -l "Something unexpected" ../dist/activity-graph*.svg
 
+      # 公共实例 github-readme-stats 被 GitHub API 限流，统计卡 / 语言卡 / 仓库卡同样改为 CI 本地出图
+      - uses: actions/checkout@v4
+        with:
+          repository: anuraghazra/github-readme-stats
+          ref: 54a7985aeefda00d5eadb55b80c17c7f976c37d2
+          path: readme-stats
+
+      - name: Render readme stats cards
+        working-directory: readme-stats
+        env:
+          PAT_1: ${{ secrets.README_STATS_TOKEN }}  # 无权限经典 PAT；GITHUB_TOKEN 读不到 stargazers 等字段
+          PORT: 5200
+        run: |
+          npm install --no-audit --no-fund
+          node express.js &
+          for i in $(seq 1 60); do curl -s localhost:5200/api/pin?username=KerroKapple\&repo=InkFrame >/dev/null && break; sleep 1; done
+          light="hide_border=true&bg_color=ffffff&title_color=a47c5b&text_color=6b5d4f&icon_color=a47c5b"
+          dark="hide_border=true&bg_color=0d1117&title_color=c9a378&text_color=9b8e7f&icon_color=c9a378"
+          api="localhost:5200/api"
+          curl -sf -o ../dist/stats.svg "$api?username=KerroKapple&show_icons=true&$light&ring_color=a47c5b"
+          curl -sf -o ../dist/stats-dark.svg "$api?username=KerroKapple&show_icons=true&$dark&ring_color=c9a378"
+          curl -sf -o ../dist/top-langs.svg "$api/top-langs?username=KerroKapple&layout=compact&$light"
+          curl -sf -o ../dist/top-langs-dark.svg "$api/top-langs?username=KerroKapple&layout=compact&$dark"
+          for repo in InkFrame BuildView Emo; do
+            curl -sf -o "../dist/pin-$repo.svg" "$api/pin?username=KerroKapple&repo=$repo&$light"
+            curl -sf -o "../dist/pin-$repo-dark.svg" "$api/pin?username=KerroKapple&repo=$repo&$dark"
+          done
+          ! grep -l "Something went wrong" ../dist/stats*.svg ../dist/top-langs*.svg ../dist/pin-*.svg
+
       - uses: crazy-max/ghaction-github-pages@v3
         with:
           target_branch: output

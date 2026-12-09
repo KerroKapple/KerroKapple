@@ -18,20 +18,20 @@
 
 <a href="https://github.com/KerroKapple/InkFrame">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-git-master-rickstaa.vercel.app/api/pin/?username=KerroKapple&repo=InkFrame&hide_border=true&bg_color=0d1117&title_color=c9a378&text_color=9b8e7f&icon_color=c9a378">
-    <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/pin/?username=KerroKapple&repo=InkFrame&hide_border=true&bg_color=ffffff&title_color=a47c5b&text_color=6b5d4f&icon_color=a47c5b" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KerroKapple/KerroKapple/output/pin-InkFrame-dark.svg">
+    <img src="https://raw.githubusercontent.com/KerroKapple/KerroKapple/output/pin-InkFrame.svg" />
   </picture>
 </a>
 <a href="https://github.com/KerroKapple/BuildView">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-git-master-rickstaa.vercel.app/api/pin/?username=KerroKapple&repo=BuildView&hide_border=true&bg_color=0d1117&title_color=c9a378&text_color=9b8e7f&icon_color=c9a378">
-    <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/pin/?username=KerroKapple&repo=BuildView&hide_border=true&bg_color=ffffff&title_color=a47c5b&text_color=6b5d4f&icon_color=a47c5b" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KerroKapple/KerroKapple/output/pin-BuildView-dark.svg">
+    <img src="https://raw.githubusercontent.com/KerroKapple/KerroKapple/output/pin-BuildView.svg" />
   </picture>
 </a>
 <a href="https://github.com/KerroKapple/Emo">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-git-master-rickstaa.vercel.app/api/pin/?username=KerroKapple&repo=Emo&hide_border=true&bg_color=0d1117&title_color=c9a378&text_color=9b8e7f&icon_color=c9a378">
-    <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/pin/?username=KerroKapple&repo=Emo&hide_border=true&bg_color=ffffff&title_color=a47c5b&text_color=6b5d4f&icon_color=a47c5b" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KerroKapple/KerroKapple/output/pin-Emo-dark.svg">
+    <img src="https://raw.githubusercontent.com/KerroKapple/KerroKapple/output/pin-Emo.svg" />
   </picture>
 </a>
 
@@ -54,14 +54,14 @@
 
 <a href="https://github.com/KerroKapple">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=KerroKapple&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c9a378&text_color=9b8e7f&icon_color=c9a378&ring_color=c9a378">
-    <img height="160" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=KerroKapple&show_icons=true&hide_border=true&bg_color=ffffff&title_color=a47c5b&text_color=6b5d4f&icon_color=a47c5b&ring_color=a47c5b" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KerroKapple/KerroKapple/output/stats-dark.svg">
+    <img height="160" src="https://raw.githubusercontent.com/KerroKapple/KerroKapple/output/stats.svg" />
   </picture>
 </a>
 <a href="https://github.com/KerroKapple">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=KerroKapple&layout=compact&hide_border=true&bg_color=0d1117&title_color=c9a378&text_color=9b8e7f">
-    <img height="160" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=KerroKapple&layout=compact&hide_border=true&bg_color=ffffff&title_color=a47c5b&text_color=6b5d4f">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KerroKapple/KerroKapple/output/top-langs-dark.svg">
+    <img height="160" src="https://raw.githubusercontent.com/KerroKapple/KerroKapple/output/top-langs.svg">
   </picture>
 </a>
 
